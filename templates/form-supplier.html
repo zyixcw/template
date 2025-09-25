@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>{{ 'Modification d\'un fournisseur' if form_data else 'Ajout d\'un fournisseur' }}</h2>
+    <form id="supplierForm" action="{{ url_for('add_supplier') }}" method="POST">
+        <div>
+            <label for="name">Fournisseur</label>
+            <input type="text" id="name" name="name" value="{{ form_data.get('name', '') }}" required>
+        </div>
+        <div>
+            <label for="address">Adresse</label>
+            <input type="text" id="address" name="address" value="{{ form_data.get('address', '') }}" required>
+        </div>
+        <div>
+            <label for="email">Mail du fournisseur</label>
+            <input type="email" id="email" name="email" value="{{ form_data.get('email', '') }}" required>
+        </div>
+        <div>
+            <label for="phone">Téléphone du fournisseur</label>
+            <input type="text" id="phone" name="phone" value="{{ form_data.get('phone', '') }}" required>
+        </div>
+        <div>
+            <button type="submit">{{ 'Modifier' if form_data else 'Ajouter' }}</button>
+            <button type="button" onclick="clearForm()">Effacer</button>
+        </div>
+    </form>
+{% endblock %}

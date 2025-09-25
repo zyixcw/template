@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Fournisseur A",
+        "address": "123 Rue de Paris, 75000 Paris",
+        "email": "fournisseurA@example.com",
+        "phone": "01 23 45 67 89"
+    },
+    {
+        "name": "Fournisseur B",
+        "address": "456 Boulevard de Lyon, 69000 Lyon",
+        "email": "fournisseurB@example.com",
+        "phone": "04 56 78 90 12"
+    },
+    {
+        "name": "Fournisseur C",
+        "address": "789 Avenue de Marseille, 13000 Marseille",
+        "email": "fournisseurC@example.com",
+        "phone": "09 87 65 43 21"
+    },
+    {
+        "name": "Fournisseur D",
+        "address": "321 Place de Nice, 06000 Nice",
+        "email": "fournisseurD@example.com",
+        "phone": "06 78 56 34 12"
+    }
+]
